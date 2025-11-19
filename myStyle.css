@@ -1,0 +1,36 @@
+*{
+    margin: auto;
+    padding: 10px;
+}
+
+body {
+    border: 1px solid black;
+}
+
+header h1 {
+    text-align: center;
+    background-color: rgb(1, 30, 156);
+    color: aliceblue;
+    height: 80px;
+    font-size: 60px;
+}
+
+nav{
+    text-align: center;
+    border: 1px solid silver;
+}
+
+main #home {
+    text-align: center;
+    color: white;
+    background-color: rgb(179, 0, 0);
+    font-size: 12px;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin: auto;
+}
+
+img {
+    margin-left: auto;
+    margin-right: auto;
+    display: block;
+}
